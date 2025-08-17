@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarkari Updates – सरकारी नौकरी, रिज़ल्ट, एडमिट कार्ड</title>
+  <meta name="description" content="सरकारी नौकरी (Sarkari Naukri), रिज़ल्ट, एडमिट कार्ड, सिलेबस, आंसर-की और लेटेस्ट नोटिफिकेशन एक जगह।">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗂️</text></svg>">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Sarkari Updates",
+    "url": "https://example.com",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://example.com/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row between center">
+      <div class="brand" onclick="location.href='./'">
+        <span class="logo">🇮🇳</span>
+        <div class="brand-text">
+          <strong>Sarkari Updates</strong>
+          <small>Jobs • Results • Admit Cards</small>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="darkToggle" class="btn ghost" aria-label="Toggle dark mode">🌓</button>
+        <a class="btn primary" href="#subscribe">Subscribe</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="container row wrap">
+      <a href="#latest" class="chip active" data-filter="all">Latest</a>
+      <a href="#jobs" class="chip" data-filter="job">Jobs</a>
+      <a href="#results" class="chip" data-filter="result">Results</a>
+      <a href="#admit" class="chip" data-filter="admit">Admit Card</a>
+      <a href="#syllabus" class="chip" data-filter="syllabus">Syllabus</a>
+      <a href="#answerkey" class="chip" data-filter="answer">Answer Key</a>
+      <a href="#state" class="chip" data-filter="state">State Jobs</a>
+    </div>
+  </nav>
+
+  <section class="ticker">
+    <div class="container">
+      <div class="marquee" id="marquee"><span>Loading latest updates…</span></div>
+    </div>
+  </section>
+
+  <main class="container grid">
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Quick Links</h3>
+        <ul class="quick">
+          <li><a href="#" rel="nofollow">UPSSSC</a></li>
+          <li><a href="#" rel="nofollow">SSC</a></li>
+          <li><a href="#" rel="nofollow">Railway</a></li>
+          <li><a href="#" rel="nofollow">Bank</a></li>
+          <li><a href="#" rel="nofollow">Navy/Airforce</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Search</h3>
+        <input id="search" class="input" type="search" placeholder="Exam / Post / Board…" />
+        <small class="muted">Type to filter results</small>
+      </div>
+      <div class="card ad">
+        <div class="ad-box">Ad Space 300×250</div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="card">
+        <h2>Latest Updates</h2>
+        <div id="list" class="list"></div>
+        <button id="loadMore" class="btn block">Load more</button>
+      </div>
+
+      <div class="card" id="subscribe">
+        <h2>📬 Free Job Alert</h2>
+        <form id="subsForm" onsubmit="return subscribe(event)">
+          <div class="row">
+            <input class="input" type="text" id="name" placeholder="Your name" required>
+            <input class="input" type="email" id="email" placeholder="Email address" required>
+          </div>
+          <button class="btn primary">Subscribe</button>
+          <small class="muted">No spam. Unsubscribe anytime.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Disclaimer:</strong> यह डेमो साइट है। आधिकारिक नोटिफिकेशन के लिए संबंधित विभाग/बोर्ड की वेबसाइट देखें।</p>
+      <p>© <span id="year"></span> Sarkari Updates • Made with ❤</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
